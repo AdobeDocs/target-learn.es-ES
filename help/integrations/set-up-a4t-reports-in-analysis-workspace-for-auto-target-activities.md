@@ -69,7 +69,7 @@ Este tutorial muestra las modificaciones recomendadas para analizar las activida
 Para crear un informe de A4T para [!UICONTROL Segmentación automática], comience con el panel **[!UICONTROL Analytics for Target]** en [!DNL Analysis Workspace], como se muestra a continuación, o comience con una tabla de forma libre. A continuación, realice las siguientes selecciones:
 
 1. **[!UICONTROL Experiencia de control]**: Puede elegir cualquier experiencia; sin embargo, anulará esta opción más adelante. Tenga en cuenta que para las actividades de [!UICONTROL Segmentación automática], la experiencia de control es realmente una estrategia de control, que consiste en a) servir aleatoriamente entre todas las experiencias o b) servir una sola experiencia (esta opción se realiza en el momento de la creación de la actividad en [!DNL Adobe Target]). Incluso si optó por la opción (b), su actividad [!UICONTROL Segmentación automática] designó una experiencia específica como control. Debe seguir el enfoque descrito en este tutorial para analizar A4T para las actividades de [!UICONTROL Segmentación automática].
-2. **[!UICONTROL Métrica De Normalización]**: Seleccione [!UICONTROL Visitas].
+2. **[!UICONTROL Métrica De Normalización]**: Select [!UICONTROL Visitas].
 3. **[!UICONTROL Métricas de éxito]**: Aunque puede seleccionar las métricas de las que desee informar, generalmente debería ver los informes de la misma métrica que se eligió para la optimización durante la creación de la actividad en [!DNL Target].
 
    Configuración del panel ![[!UICONTROL Analytics for Target] para [!UICONTROL actividades de segmentación automática].](assets/Figure1.png)
@@ -94,7 +94,7 @@ Tenga en cuenta que este reemplazo invalida los cálculos predeterminados de [!U
 
 >[!NOTE]
 >
->Actualmente, los números [!UICONTROL Alza y confianza] no están disponibles para las dimensiones [!UICONTROL Control vs. Objetivo] de los informes de A4T para [!UICONTROL Segmentación automática]. Hasta que se agregue la compatibilidad, [!UICONTROL Alza y confianza] se pueden calcular manualmente descargando la [calculadora de confianza](https://experienceleague.adobe.com/docs/target/assets/complete_confidence_calculator.xlsx?lang=es).
+>Actualmente, los números [!UICONTROL Alza y confianza] no están disponibles para las dimensiones [!UICONTROL Control vs. Objetivo] de los informes de A4T para [!UICONTROL Segmentación automática]. Hasta que se agregue la compatibilidad, [!UICONTROL Alza y confianza] se pueden calcular manualmente descargando la [calculadora de confianza](https://experienceleague.adobe.com/docs/target/assets/complete_confidence_calculator.xlsx).
 
 ## Agregar desgloses de métricas de nivel de experiencia
 
@@ -143,7 +143,7 @@ Si prefiere informar sobre las visitas en las que el usuario realmente interactu
 
 **Para crear el segmento:**
 
-1. Seleccione la opción **[!UICONTROL Componentes > Crear segmento]** en la barra de herramientas [!DNL Analysis Workspace].
+1. Select cambió la opción **[!UICONTROL Componentes > Crear segmento]** de la barra de herramientas [!DNL Analysis Workspace].
 2. Especifique un **[!UICONTROL Título]** para el segmento. En el ejemplo que se muestra a continuación, el segmento se denomina [!DNL "Hit with specific Auto-Target activity"].
 3. Arrastre la dimensión **[!UICONTROL Actividades de Target]** a la sección del segmento **[!UICONTROL Definición]**.
 4. Utilice el operador **[!UICONTROL equals]**.
@@ -193,12 +193,12 @@ Para ver las métricas de objetivo que tienen la misma metodología de atribuci�
    ![icono de engranaje.png](assets/gearicon.png)
 
 1. En el menú resultante, desplácese hasta **[!UICONTROL Configuración de datos]**.
-1. Seleccione **[!UICONTROL Usar modelo de atribución no predeterminado]** (si no está seleccionado todavía).
+1. Select **[!UICONTROL Usar modelo de atribución no predeterminado]** (si no está seleccionado).
 
    ![non-defaultattributionmodel.png](assets/non-defaultattributionmodel.png)
 
 1. Haga clic en **[!UICONTROL Editar]**.
-1. Seleccione **[!UICONTROL Modelo]**: **[!UICONTROL Participación]** y **[!UICONTROL Ventana retrospectiva]**: **[!UICONTROL Visita]**.
+1. Select **[!UICONTROL Modelo]**: **[!UICONTROL Participación]** y **[!UICONTROL Ventana retrospectiva]**: **[!UICONTROL Visita]**.
 
    ![Participación por visita.png](assets/ParticipationbyVisit.png)
 
@@ -246,12 +246,12 @@ Con las modificaciones realizadas en las métricas de objetivo [!UICONTROL Visit
 
 Para ello, cree una [!UICONTROL Métrica calculada], para hacerlo, siga estos pasos:
 
-1. Seleccione la opción **[!UICONTROL Componentes > Crear métrica]** en la barra de herramientas [!DNL Analysis Workspace].
+1. Select cambió la opción **[!UICONTROL Componentes > Crear métrica]** de la barra de herramientas [!DNL Analysis Workspace].
 1. Especifique un **[!UICONTROL Título]** para la métrica. Por ejemplo, &quot;Tasa de conversión corregida por la visita para la actividad XXX&quot;.
-1. Seleccionar **[!UICONTROL Formato]** = Porcentaje y **[!UICONTROL Lugares decimales]** = 2.
+1. Select **[!UICONTROL Formato]** = Porcentaje y **[!UICONTROL Lugares decimales]** = 2.
 1. Arrastre la métrica de objetivo relevante para su actividad (por ejemplo, [!UICONTROL Conversiones de actividad]) a la definición y utilice el icono de engranaje de esta métrica de objetivo para ajustar el modelo de atribución a (Participación|Visita), como se describió anteriormente.
-1. Seleccione **[!UICONTROL Agregar > Contenedor]** en la parte superior derecha de la sección **[!UICONTROL Definición]**.
-1. Seleccione el operador de división (÷) entre los dos contenedores.
+1. Select **[!UICONTROL Agregar > Contenedor]** desde la parte superior derecha de la sección **[!UICONTROL Definición]**.
+1. Select utiliza el operador de división (÷) entre los dos contenedores.
 1. Arrastre el segmento creado anteriormente, denominado &quot;Visita con una actividad [!UICONTROL de segmentación automática] específica&quot;, en este tutorial para esta actividad [!DNL Auto-Target] específica.
 1. Arrastre la métrica **[!UICONTROL Visitas]** al contenedor de segmentos.
 1. Haga clic en **[!UICONTROL Guardar]**.
